@@ -1,0 +1,129 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Patrick Mariadass",
+    "label": "Country General Manager (Mobility)",
+    "email": "patrickdass93@gmail.com",
+    "phone": "+60173403548",
+    "url": "https://www.linkedin.com/in/patrickmariadass/",
+    "location": {
+      "city": "Petaling Jaya",
+      "region": "Selangor",
+      "countryCode": "MY"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "patrickmariadass",
+        "url": "https://www.linkedin.com/in/patrickmariadass/"
+      }
+    ],
+    "summary": "Country-level mobility operator and GM with 10+ years across SOCAR/Trevo, Grab and Uber. Led 0→1 market entry and rapid scaling: grew Trevo Malaysia to 8,000 cars in 6 months (5,000 active) and launched Trevo Indonesia’s driver service to 8,000 cars in 4 months (6,000 active). Deep experience owning multi-million RM budgets and unit economics, driving 50%+ cost reductions, and improving supply/fulfilment performance to unlock double-digit revenue growth. Strong government & regulatory relationships (APAD, Ministry of Transport) and proven people leadership (50+ hires; 7 direct reports) across strategy, operations, growth and partnerships."
+  },
+  "work": [
+    {
+      "name": "Socar & Trevo",
+      "position": "Head of Business",
+      "location": "Kuala Lumpur, Malaysia",
+      "startDate": "2020-07",
+      "summary": "Started in City Operations (Penang), scaled new city launches across Malaysia and Indonesia, moved into business strategy in Jakarta, then returned to Malaysia to lead and refine Trevo Malaysia.",
+      "highlights": [
+        "Launched and scaled Trevo Malaysia & Indonesia: Led 0→1 market entry, growing fleet to 8,000 cars (5,000 active) in 6 months; replicated playbook in Indonesia with 8,000 cars (6,000 active) in 4 months by launching driver service.",
+        "Improved supply & marketplace outcomes: 13pp improvement in booking fulfilment (+18% revenue); halved host rejection rates; increased supply availability by 20%; achieved 2.1 cars/host with onboarding cost < RM100.",
+        "Owned budgets and cost base: Introduced SEA vendor alternatives (>30% cost reduction) contributing to 50% YoY spend reduction across RM20–40M budget.",
+        "Regulatory & government relations: Built relationships with APAD and Ministry of Transport; spearheaded proof-of-concept licensing and participated in Transport Act amendments.",
+        "Partnerships for growth and credibility: Designed and secured partnerships to strengthen brand trust and expand supply networks.",
+        "Built and led teams at scale: Hired and managed 50+ team members; 7 direct reports and 50+ indirect reports; set KPIs, coaching, and career progression.",
+        "Raised service standards: Implemented host-standards programme targeting >90% acceptance in 3 months; designed driver/host training to elevate service levels."
+      ]
+    },
+    {
+      "name": "Grab Malaysia",
+      "position": "Northern Regional Development",
+      "location": "Penang, Malaysia",
+      "startDate": "2018-06",
+      "endDate": "2020-07",
+      "summary": "Led growth and regional development across Northern and East Coast Malaysia, using central data to drive regional strategy and execution.",
+      "highlights": [
+        "Developed and executed group merchant acquisition programs (95% take-up rate).",
+        "Achieved 500 new merchant acquisitions in a single month (top regional performance in Malaysia).",
+        "Led e-hailing licence compliance for Northern & East Coast regions (+40% compliance)."
+      ]
+    },
+    {
+      "name": "Uber Malaysia",
+      "position": "Operations Associate",
+      "location": "Kuala Lumpur, Malaysia",
+      "startDate": "2015-05",
+      "endDate": "2018-05",
+      "summary": "Led Uber Greenlight Hub operations in Kuala Lumpur and Penang and supported risk operations for Malaysia.",
+      "highlights": [
+        "Built and maintained a spreadsheet-based system to improve sales team efficiency and track onboardings from walk-ins and appointments.",
+        "Formed partnerships to improve driver acquisition via Uber Business Partner & Uber DOST network.",
+        "Partnered with AsiaWash, Coffee On The Table, Case Zone and other local partners to improve driver experience."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Asia Pacific University of Technology and Innovation",
+      "studyType": "BSc (Hons)",
+      "area": "Information Technology (Mobile Technology specialism)",
+      "startDate": "2011-05",
+      "endDate": "2019-03",
+      "score": "CGPA 3.0"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Country GM Leadership",
+      "level": "Senior",
+      "keywords": ["Country strategy", "Operating cadence", "Cross-functional leadership", "Stakeholder management", "Executive communications"]
+    },
+    {
+      "name": "Mobility Marketplace & Unit Economics",
+      "level": "Senior",
+      "keywords": ["Supply & demand balancing", "Fulfilment", "Utilisation", "Pricing levers", "Contribution margin"]
+    },
+    {
+      "name": "P&L & Financial Management",
+      "level": "Senior",
+      "keywords": ["Budget ownership", "Cost structure", "Vendor strategy", "Runway extension", "Profitability initiatives"]
+    },
+    {
+      "name": "Market Entry & Scaling (0→1)",
+      "level": "Senior",
+      "keywords": ["Go-to-market", "Launch playbooks", "City/market expansion", "Operating model design", "Execution under ambiguity"]
+    },
+    {
+      "name": "Partnerships & Business Development",
+      "level": "Senior",
+      "keywords": ["Strategic partnerships", "Negotiation", "Commercial structuring", "Ecosystem building", "Brand credibility"]
+    },
+    {
+      "name": "Regulatory & Government Relations",
+      "level": "Senior",
+      "keywords": ["APAD", "Ministry of Transport", "Licensing", "Compliance", "Policy engagement"]
+    },
+    {
+      "name": "Performance Management & Analytics",
+      "level": "Advanced",
+      "keywords": ["KPI frameworks", "Dashboards", "Forecasting", "Root-cause analysis", "Decision-making with data"]
+    },
+    {
+      "name": "People Leadership",
+      "level": "Senior",
+      "keywords": ["Hiring", "Org design", "Coaching", "Performance management", "Leadership development"]
+    }
+  ],
+  "references": [
+    {
+      "name": "References",
+      "reference": "Available upon request."
+    }
+  ],
+  "meta": {
+    "version": "v1.0.0",
+    "lastModified": "2025-12-12"
+  }
+}
